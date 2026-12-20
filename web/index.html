@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Por grama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@400;520;650&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3d32'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23f6f1e6' font-family='Georgia'%3Eg%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/web/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="nav">
+        <a class="brand" href="#/calcular">
+          <span class="mark" aria-hidden="true">g</span>
+          <span class="brand-text">
+            <strong>Por grama</strong>
+            <small>preço da proteína</small>
+          </span>
+        </a>
+        <nav aria-label="Seções">
+          <a href="#/calcular" data-route="calcular">Questionário</a>
+          <a href="#/lista" data-route="lista">Lista</a>
+          <a href="#/barata" data-route="barata">Mais barata</a>
+        </nav>
+        <p class="nav-note">A porção do rótulo, o peso da embalagem e o preço pago viram o custo real de cada grama de proteína.</p>
+      </aside>
+      <main id="view" class="view"></main>
+    </div>
+    <noscript>
+      <p class="noscript">Esta interface precisa de JavaScript para conversar com a API.</p>
+    </noscript>
+    <script src="/web/app.js"></script>
+  </body>
+</html>
